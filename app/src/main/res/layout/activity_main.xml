@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:orientation="vertical"
+    android:background="#F0EFEB" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:id="@+id/page_scroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:id="@+id/page" android:orientation="vertical" android:padding="20dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E3E0D9" />
+    <LinearLayout android:id="@+id/navigation" android:orientation="horizontal" android:gravity="center"
+        android:padding="6dp" android:background="#FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>
